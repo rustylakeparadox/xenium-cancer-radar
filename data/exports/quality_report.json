@@ -1,8 +1,8 @@
 {
-  "total_candidates": 5529,
-  "accepted": 885,
-  "manual_review": 1289,
-  "rejected": 3355,
-  "xenium_datasets": 48,
-  "foundation_models": 837
+  "total_candidates": 5533,
+  "accepted": 922,
+  "manual_review": 1279,
+  "rejected": 3332,
+  "xenium_datasets": 77,
+  "foundation_models": 845
 }
